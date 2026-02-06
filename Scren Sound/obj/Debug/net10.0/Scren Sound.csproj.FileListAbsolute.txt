@@ -12,3 +12,18 @@ C:\Users\014.449880\source\repos\Scren Sound\Scren Sound\obj\Debug\net10.0\refin
 C:\Users\014.449880\source\repos\Scren Sound\Scren Sound\obj\Debug\net10.0\Scren Sound.pdb
 C:\Users\014.449880\source\repos\Scren Sound\Scren Sound\obj\Debug\net10.0\Scren Sound.genruntimeconfig.cache
 C:\Users\014.449880\source\repos\Scren Sound\Scren Sound\obj\Debug\net10.0\ref\Scren Sound.dll
+C:\Users\014.449880\source\repos\Scren-Sound\Scren Sound\bin\Debug\net10.0\Scren Sound.exe
+C:\Users\014.449880\source\repos\Scren-Sound\Scren Sound\bin\Debug\net10.0\Scren Sound.deps.json
+C:\Users\014.449880\source\repos\Scren-Sound\Scren Sound\bin\Debug\net10.0\Scren Sound.runtimeconfig.json
+C:\Users\014.449880\source\repos\Scren-Sound\Scren Sound\bin\Debug\net10.0\Scren Sound.dll
+C:\Users\014.449880\source\repos\Scren-Sound\Scren Sound\bin\Debug\net10.0\Scren Sound.pdb
+C:\Users\014.449880\source\repos\Scren-Sound\Scren Sound\obj\Debug\net10.0\Scren Sound.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\014.449880\source\repos\Scren-Sound\Scren Sound\obj\Debug\net10.0\Scren Sound.AssemblyInfoInputs.cache
+C:\Users\014.449880\source\repos\Scren-Sound\Scren Sound\obj\Debug\net10.0\Scren Sound.AssemblyInfo.cs
+C:\Users\014.449880\source\repos\Scren-Sound\Scren Sound\obj\Debug\net10.0\Scren Sound.csproj.CoreCompileInputs.cache
+C:\Users\014.449880\source\repos\Scren-Sound\Scren Sound\obj\Debug\net10.0\Scren Sound.sourcelink.json
+C:\Users\014.449880\source\repos\Scren-Sound\Scren Sound\obj\Debug\net10.0\Scren Sound.dll
+C:\Users\014.449880\source\repos\Scren-Sound\Scren Sound\obj\Debug\net10.0\refint\Scren Sound.dll
+C:\Users\014.449880\source\repos\Scren-Sound\Scren Sound\obj\Debug\net10.0\Scren Sound.pdb
+C:\Users\014.449880\source\repos\Scren-Sound\Scren Sound\obj\Debug\net10.0\Scren Sound.genruntimeconfig.cache
+C:\Users\014.449880\source\repos\Scren-Sound\Scren Sound\obj\Debug\net10.0\ref\Scren Sound.dll
