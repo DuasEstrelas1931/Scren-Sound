@@ -40,7 +40,7 @@ void ExibirOpcoesDoMenu()
             AvaliarUmaBanda();
             break;                
         case 4:
-            Console.WriteLine($"Você escolheu a opção {opcaoEscolhida}");
+            ExibirMedia();
             break;
         case -1:               
             Console.WriteLine($"Você escolheu a opção {opcaoEscolhida}");
@@ -107,11 +107,38 @@ void AvaliarUmaBanda()
     else
     {
         Console.WriteLine($"A banda {nomeDaBanda} não está registrada. Por favor, registre a banda antes de avaliá-la.");
+        Console.WriteLine("\nPressione qualquer tecla para voltar ao menu.");
+        Console.ReadKey();
+        Console.Clear();
+        ExibirOpcoesDoMenu();
     }
-    Console.WriteLine("\nPressione qualquer tecla para voltar ao menu.");
-    Console.ReadKey();
+    
+}
+void ExibirMedia()
+{
     Console.Clear();
-    ExibirOpcoesDoMenu();
+    ExibirTituloDaSecao("Exibir média da banda");
+    Console.WriteLine("Digite o nome da banda que deseja exibir a média:");
+    string nomeDaBanda = Console.ReadLine()!;
+    if (bandasRegistradas.ContainsKey(nomeDaBanda))
+    {
+        List<int> notas = bandasRegistradas[nomeDaBanda];
+        Console.WriteLine($"\nA média da banda {nomeDaBanda} é {notas.Average()}");
+        Console.WriteLine("Digite uma tecla para votar ao menu principal");
+        Console.ReadLine();
+        Console.Clear();
+        ExibirOpcoesDoMenu();
+
+    }
+    else
+    {
+        Console.WriteLine($"\nA banda {nomeDaBanda} não está registrada. Por favor, registre a banda antes de avaliá-la.");
+        Console.WriteLine("Pressione qualquer tecla para voltar ao menu.");
+        Console.ReadKey();
+        Console.Clear();
+        ExibirOpcoesDoMenu();
+    }
+
 }
 
 ExibirLogo();
